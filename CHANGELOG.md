@@ -4,6 +4,7 @@ All notable changes to Aurelian are recorded here.
 
 ## Unreleased
 
+- Added the current project direction and the three-way comparison that will test it.
 - Reworked the README around project purpose, workflows, tools, data, and getting started.
 - Added architecture, workflow, and reliability guides with concrete development examples.
 - Distinguished the published instruction framework from the separate Runtime and Trust Core implementations.
