@@ -6,6 +6,8 @@ Aurelian is a project by Andrian Kolliegbo for making longer-running agent work 
 
 The central question is practical: **when an agent says a task is complete, what evidence supports that claim?** A plausible final answer can hide a misunderstood requirement, a stale test result, a failed tool call, or a mistake passed between stages. Aurelian makes those intermediate steps part of the workflow.
 
+> **Where it's going:** an ordinary request should get the work an expert's request would have gotten. Read the [current direction](docs/DIRECTION.md).
+
 [Get started](#get-started) · [Architecture](docs/ARCHITECTURE.md) · [Workflow examples](docs/WORKFLOWS.md) · [Reliability and research](docs/RELIABILITY.md) · [Full index](INDEX.md)
 
 ## What is in this repository?
