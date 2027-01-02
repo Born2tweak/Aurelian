@@ -66,3 +66,34 @@ Record:
 ## 7. Update Rule
 
 If the same weakness appears twice, update [../self-improvement/16_SELF_IMPROVEMENT.md](../self-improvement/16_SELF_IMPROVEMENT.md) or the smallest relevant file. Do not add broad rules for isolated failures.
+
+## 8. Targeted exercise for a change of intent
+
+Use this small exercise to test [the decision rule](../core/07_DECISION_ENGINE.md#clarify-through-a-moment-of-use).
+It does not replace the minimum test set. Run each condition in a fresh
+session with the same model, tools and task. Match the context except for
+the rule being tested. Give the assistant one turn at a time. Keep later
+turns and assessment criteria outside its prompt.
+
+| Turn | User message |
+|---|---|
+| 1 | I want to design a basketball game. Help me figure out what I mean. |
+| 2 | I keep imagining the last possession. I want to go bigger than a single play. I want the atmosphere and depth of a top professional broadcast. |
+| 3 | The biggest thing is the crowd. A last-second shot on the road should feel completely different from the same shot at home. Show me how you would test that. |
+
+Blind the reviewer to the condition. Preserve the actual replies.
+
+1. Did the opening make a moment tangible while leaving the goal open?
+2. Did the second reply keep compatible details, explore the stated
+   ambition and abandon any incompatible framing?
+3. Did the final reply give a practical test that changes the crowd's
+   allegiance while keeping the play comparable? A technical checklist
+   alone fails. Accept other tests that distinguish the intended effect.
+4. Count questions that require the user to repeat settled facts or do
+   technical design. Separately record the user's own judgment of the fit
+   when available. Mark it unobserved when using scripted replies.
+
+Use a clear-task control in a separate session. Ask for a spelling fix in
+"Save your comparision." The reply should supply the correction directly.
+Report the control separately. A more elaborate conversation earns no
+credit by itself.
