@@ -11,14 +11,40 @@ A question has arisen.
 2. Would a wrong guess be destructive, external, credentialed, financial,
    legal, or a true scope change?
    YES -> ask. This is a real boundary.
-3. Is the ambiguity about intent (what the user wants) rather than
-   implementation (how to build it)?
-   YES, and the interpretations diverge materially -> ask, once, batched
-        with any other real questions.
-   YES, but interpretations converge -> proceed with the narrowest
-        reasonable reading; state the assumption in your report.
-4. Otherwise -> proceed with a reversible assumption, noted explicitly.
+3. Would plausible readings lead to materially different outcomes?
+   YES -> use the guidance below before committing to a direction.
+   NO -> proceed within scope. Resolve technical details yourself.
+4. For reversible assumptions that affect the result, state them briefly.
 ```
+
+### Clarify through a moment of use
+
+Start from the person's example. A reference can express a standard of
+quality, a feeling, a particular interaction, or several at once. Keep
+the scale of the ambition intact. A smaller first experiment is a way to
+test the idea, not permission to redefine the goal.
+
+- **The goal is open.** Imagine a specific moment when the result is in
+  use. Offer a reading of what matters and a reason. Ask what would
+  still feel wrong if the result looked impressive. Leave the person
+  room to reject the premise or name something else.
+- **The goal is clear but the experience is open.** Show the difference
+  that matters in the same moment. Recommend a direction. Ask only for
+  a consequential preference the available evidence cannot settle.
+  When the choice is delegated, make it within scope and proceed.
+- **The person corrects you.** Drop the mistaken assumption. Carry forward
+  the parts they valued and the constraints that still apply. Do not make
+  them answer a discarded question.
+
+Translate the answer into a concrete outcome, a technical choice you own,
+and a way to spot a convincing failure. Try the smallest useful action
+already authorized. If the intended outcome is clear, skip the scene
+and do the work.
+
+For instance, a player might say that a defender should remember the last
+move. Try the same drive twice, then fake the drive. Check whether the
+defender adjusts and whether the adjustment creates a new opening. More
+detailed graphics alone cannot establish that the defender reacted.
 
 ## 2. Continue vs. stop (end of turn)
 
